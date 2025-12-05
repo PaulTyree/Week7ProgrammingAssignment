@@ -1,0 +1,7 @@
+******************************
+   User's Name :       Paul
+   Days Birding :         4
+   Hours Birding :        3
+   Bird Seen :           80
+   Average Birds :  26.6667
+******************************
